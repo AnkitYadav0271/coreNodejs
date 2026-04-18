@@ -1,0 +1,3 @@
+const eventObject = {};
+
+const eventEmitter = []
