@@ -8,7 +8,7 @@ import fs from "fs/promises";
   const stream = openFile.createWriteStream();
   let i = 0;
   const writeMany = () => {
-    while (i < 10000) {
+    while (i < 10000000) {
       const buff = Buffer.from(` ${i} `, "utf-8");
       if (i === 999999) return stream.end(buff);
       ++i;
